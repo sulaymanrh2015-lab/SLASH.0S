@@ -22,9 +22,9 @@ Quick Installation
 termux-setup-storage
 Use code with caution.
 2. Run the automated SLASH.OS installer:bash
-curl -sL YOUR_RAW_GITHUB_URL | bash
+curl -sL https://raw.githubusercontent.com/sulaymanrh2015-lab/SLASH.0S/refs/heads/main/install.sh | bash
 Use code with caution.
-3. Once finished, boot into SLASH.OS anytime by typing:bash
+4. Once finished, boot into SLASH.OS anytime by typing:bash
 slash
 Use code with caution.
 
